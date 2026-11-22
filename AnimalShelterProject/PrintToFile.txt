@@ -1,34 +1,41 @@
 Braden's Rescue
 ****************
-Animal name = Luna
-Animal species = Dog
+Animal name = terry
+Animal species = BeardedDragon
+Animal weight = 3.217
+Animal weight category = small
+Animal daily food amount = 0.2
+Animal weekly food amount= 1.4000000000000001
+****************
+Animal name = jerry
+Animal species = Snake
 Animal weight = 20.0
 Animal weight category = medium
-Animal daily food amount = 1.5
-Animal weekly food amount= 10.5
+Animal daily food amount = 1.79
+Animal weekly food amount= 12.530000000000001
 ****************
-Animal name = Pip
+Animal name = larry
+Animal species = Racoon
+Animal weight = 30.1
+Animal weight category = medium
+Animal daily food amount = 3.0
+Animal weekly food amount= 21.0
+****************
+Animal name = berry
+Animal species = Deer
+Animal weight = 170.31
+Animal weight category = Extra Large
+Animal daily food amount = 6.0
+Animal weekly food amount= 42.0
+****************
+Animal name = carey
 Animal species = Bird
-Animal weight = 0.8
+Animal weight = 0.7
 Animal weight category = small
 Animal daily food amount = 0.1
 Animal weekly food amount= 0.7000000000000001
 ****************
-Animal name = Rex
-Animal species = Dog
-Animal weight = 100.0
-Animal weight category = Extra Large
-Animal daily food amount = 3.0
-Animal weekly food amount= 21.0
-****************
-Animal name = Bella
-Animal species = Cat
-Animal weight = 8.0
-Animal weight category = small
-Animal daily food amount = 0.6
-Animal weekly food amount= 4.2
-****************
 Animals at or above average daily food:
  
-Luna
-Rex
+larry
+berry

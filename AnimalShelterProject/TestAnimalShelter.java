@@ -16,8 +16,8 @@ public class TestAnimalShelter {
 		{
 			RescueCenter testRescueCenter = new RescueCenter("Braden's Rescue", 5);
 			rescueSetUp(fileName, testRescueCenter);
-			testRescueCenter.displayShelterDetails();
-			testRescueCenter.displayAboveAverage();
+			testRescueCenter.displayAnimalResults();
+			testRescueCenter.displayAnimalsAtOrAboveAverageDailyFood();
 			testRescueCenter.writeAnimalsToFile("PrintToFile.txt");
 			
 		}
@@ -82,8 +82,8 @@ class Animal
 		this.species = animalSpecies;
 	}
 	
-	//display animal info method 
-	public void displayAnimalInfo()
+	//display animal info/analysis method
+	public void displayAnimalAnalysis()
 	{
 		System.out.println("name = " + name);
 		System.out.println("species = " + species);
@@ -149,11 +149,7 @@ class Animal
 		
 		return animalWeightCategory;
 	}
-	//display animal analysis method
-	public void displayAnimalAnalysis()
-	{
-		
-	}
+	
 }
 //end Animal Class
 
@@ -189,13 +185,13 @@ class RescueCenter
 	}
 	
 	//getter for shelter name
-	public String getSheltername()
+	public String getRescuename()
 	{
 		return rescueName;
 	}
 	
 	//getter for number of animals
-	public int getNumberAnimals()
+	public int getAnimalCount()
 	{
 		return animalCount;
 	}
@@ -203,7 +199,7 @@ class RescueCenter
 	
 	
 	//getter for total weekly food amount 
-	public double getTotalWeeklyFood()
+	public double calculateTotalWeeklyFood()
 	{
 		double totalWeeklyFood = 0;
 		for (int index = 0; index < animalCount; index++)
@@ -228,7 +224,7 @@ class RescueCenter
 	}
 	
 	//list animals at or above 
-	public void displayAboveAverage()
+	public void displayAnimalsAtOrAboveAverageDailyFood()
 	{
 		System.out.println("Animals at or above average daily food:");
 		System.out.println(" ");
@@ -242,7 +238,7 @@ class RescueCenter
 	}
 	
 	//method to display shelter details 
-	public void displayShelterDetails()
+	public void displayAnimalResults()
 	{
 		System.out.println(rescueName);
 		System.out.println("********************");
@@ -251,7 +247,7 @@ class RescueCenter
 		System.out.println("********************");
 		for(int index = 0; index < animalCount; index ++)
 		{
-			animals[index].displayAnimalInfo();
+			animals[index].displayAnimalAnalysis();
 			System.out.println("********************");
 			
 		}
