@@ -1,4 +1,4 @@
-Braden's Rescue
+Happy Tails Rescue
 ****************
 Animal name = Luna
 Animal species = Dog

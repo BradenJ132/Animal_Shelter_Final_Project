@@ -21,7 +21,7 @@ public class TestAnimalShelter {
 	
 		try
 		{
-			RescueCenter testRescueCenter = new RescueCenter("Braden's Rescue", 5);
+			RescueCenter testRescueCenter = new RescueCenter("Happy Tails Rescue", 5);
 			rescueSetUp(fileName, testRescueCenter);
 			testRescueCenter.displayAnimalResults();
 			testRescueCenter.displayAnimalsAtOrAboveAverageDailyFood();
