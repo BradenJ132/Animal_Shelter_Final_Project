@@ -6,12 +6,19 @@ import java.io.FileNotFoundException;
 public class TestAnimalShelter {
 
 	public static void main(String[] args) {
+		runAnalysis();
+	}
+	
+	public static void runAnalysis()
+	{
 		displayProgramOverview();
 		Scanner input = new Scanner(System.in);
-		System.out.print("Enter File name");
+		System.out.println("Enter File name");
 		
+	
 		String fileName = input.nextLine() + ".txt";
 		input.close();
+	
 		try
 		{
 			RescueCenter testRescueCenter = new RescueCenter("Braden's Rescue", 5);
@@ -25,6 +32,8 @@ public class TestAnimalShelter {
 		{
 			System.out.println("Error: Unable to find file " + fileName);
 		}
+	
+	
 			
 //String animalName, String animalSpecies, double animalWeight, double dailyFoodAmount
 	}
