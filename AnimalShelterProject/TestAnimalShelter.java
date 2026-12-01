@@ -15,7 +15,6 @@ public class TestAnimalShelter {
 		Scanner input = new Scanner(System.in);
 		System.out.println("Enter File name");
 		
-	
 		String fileName = input.nextLine() + ".txt";
 		input.close();
 	
@@ -33,8 +32,6 @@ public class TestAnimalShelter {
 			System.out.println("Error: Unable to find file " + fileName);
 		}
 	
-	
-			
 //String animalName, String animalSpecies, double animalWeight, double dailyFoodAmount
 	}
 //read from file
@@ -67,8 +64,6 @@ public class TestAnimalShelter {
 		System.out.println("Writes rescue information and analysis to a file");
 		System.out.println("*****************************");
 		System.out.println("");
-		
-	
 		
 	}
 }
@@ -170,8 +165,6 @@ class RescueCenter
 	private int animalCount;
 	private Animal animals[];
 	
-	
-	
 	//Shelter Constructor
 	public RescueCenter(String shelterName, int maxNumberAnimals)
 	{
@@ -204,8 +197,6 @@ class RescueCenter
 	{
 		return animalCount;
 	}
-	
-	
 	
 	//getter for total weekly food amount 
 	public double calculateTotalWeeklyFood()
