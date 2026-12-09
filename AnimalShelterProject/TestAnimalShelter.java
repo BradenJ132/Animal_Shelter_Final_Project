@@ -64,7 +64,6 @@ public class TestAnimalShelter {
 		System.out.println("Writes rescue information and analysis to a file");
 		System.out.println("*****************************");
 		System.out.println("");
-		
 	}
 }
 //start Animal Class
@@ -75,7 +74,6 @@ class Animal
 	private double dailyFoodAmount;
 	private double weight;
 	private String species;
-	
 	
 	//constructor for animal object
 	public Animal(String animalName, String animalSpecies, double animalWeight, double dailyFoodAmount)
@@ -95,7 +93,6 @@ class Animal
 		System.out.println("weight category = " + determineWeightCategory());
 		System.out.println("daily food = " + dailyFoodAmount);
 		System.out.println("weekly food = " + calculateWeeklyFood());
-		
 	}
 	
 	//getter for animal name
@@ -124,7 +121,6 @@ class Animal
 	//calculates weekly food and getter for weekly food
 	public double calculateWeeklyFood()
 	{
-		
 		double currentWeeklyFood = dailyFoodAmount * 7;
 		return currentWeeklyFood;
 	}
@@ -236,7 +232,6 @@ class RescueCenter
 					}
 		}
 	}
-	
 	//method to display shelter details 
 	public void displayAnimalResults()
 	{
@@ -249,9 +244,7 @@ class RescueCenter
 		{
 			animals[index].displayAnimalAnalysis();
 			System.out.println("********************");
-			
 		}
-		
 	}
 	//write animals to file method
 		public void writeAnimalsToFile(String fileName) throws FileNotFoundException
@@ -283,7 +276,6 @@ class RescueCenter
 						}
 			}
 			writeToFile.close();
-			
 		}
 		catch (FileNotFoundException exception)
 		{
